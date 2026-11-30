@@ -245,6 +245,12 @@
 		"avatarUrl": "https://avatars.githubusercontent.com/u/2131270?v=4",
 		"license": "NOASSERTION"
 	},
+	"rastapasta/mapscii": {
+		"description": "🗺  MapSCII is a Braille & ASCII world map renderer for your console - enter => telnet mapscii.me <= on Mac (brew install telnet) and Linux, connect with PuTTY on Windows",
+		"language": "JavaScript",
+		"avatarUrl": "https://avatars.githubusercontent.com/u/1259904?v=4",
+		"license": "MIT"
+	},
 	"rawtherapee/rawtherapee": {
 		"description": "A powerful cross-platform raw photo processing program",
 		"language": "C++",
