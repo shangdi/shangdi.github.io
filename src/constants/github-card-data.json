@@ -66,7 +66,7 @@
 		"license": "GPL-3.0"
 	},
 	"deluge-torrent/deluge": {
-		"description": "Deluge BitTorrent client - Git mirror, PRs only",
+		"description": "Deluge BitTorrent Client",
 		"language": "Python",
 		"avatarUrl": "https://avatars.githubusercontent.com/u/6733935?v=4",
 		"license": "NOASSERTION"

@@ -1,6 +1,7 @@
 ---
 title: "Opencode 101"
 published: 2026-11-25T09:14:21
+updated: 2026-11-30
 draft: false
 image: "../images/opencode/featured.png"		
 description: "How to install and effectively use opencode for coding purpose"

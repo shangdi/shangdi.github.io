@@ -124,6 +124,7 @@ tldr
 awww
 vnstat
 wireguard
+rclone
 ```
 
 :::
