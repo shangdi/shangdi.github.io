@@ -181,6 +181,17 @@ Dengan terbangunnya SSH tunneling, kita bisa mengakses `localhost:3000` di brows
 
 ![OWASP Juice Shop with Docker and SSH tunneling](../images/juiceshop/ss1.png)
 
+Jika sudah selesai, kita bisa memutuskan SSH tunnel-nya dengan perintah:
+
+```shell
+# mencari PID-nya baru mematikan proses menggunakan PID
+pgrep -fa "ssh -fN"
+pkill -P <PID>
+
+# atau langsung mematikan semua proses yang jalan dengan perintah "ssh -fN"
+pkill -f "ssh -fN"
+```
+
 Selesai.
 
 
