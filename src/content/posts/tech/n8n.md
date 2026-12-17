@@ -1,6 +1,7 @@
 ---
 title: "AI Automation with n8n and 9Router + Telegram"
 published: 2026-12-03T17:34:35+07:00
+updated: 2026-12-17
 draft: false
 pinned: false
 image: "../images/n8n/featured.png"
