@@ -1,7 +1,7 @@
 ---
 title: "Opencode 101"
 published: 2026-11-25T09:14:21
-updated: 2026-11-30
+updated: 2026-12-04
 draft: false
 image: "../images/opencode/featured.png"		
 description: "How to install and effectively use opencode for coding purpose"
@@ -107,6 +107,20 @@ Untuk memastikan instalasi sudah selesai dengan baik:
 
 ```shell
 opencode -v
+```
+
+### Update
+
+Untuk meng-_update_ atau meng-_upgrade_ (sama aja, beda istilah) `opencode`, gunakan perintah:
+
+```shell
+opencode update --method <PILIH_METODENYA>
+```
+
+Terdapat beberapa metode yang bisa digunakan, tergantung cara kita pertama kali _install_ `opencode`. Nah, karena tadi saya _install_ via `curl`, maka, cara _update_-nya adalah dengan:
+
+```shell
+opencode update --method curl
 ```
 
 ## Usage

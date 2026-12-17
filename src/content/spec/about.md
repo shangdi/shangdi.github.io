@@ -125,6 +125,7 @@ awww
 vnstat
 wireguard
 rclone
+f3
 ```
 
 :::

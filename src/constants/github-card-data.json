@@ -137,6 +137,12 @@
 		"avatarUrl": "https://avatars.githubusercontent.com/u/8456633?v=4",
 		"license": "MIT"
 	},
+	"juice-shop/juice-shop": {
+		"description": "OWASP Juice Shop: Probably the most modern and sophisticated insecure web application",
+		"language": "TypeScript",
+		"avatarUrl": "https://avatars.githubusercontent.com/u/83415759?v=4",
+		"license": "MIT"
+	},
 	"karlstav/cava": {
 		"description": "Cross-platform Audio Visualizer",
 		"language": "C",

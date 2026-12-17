@@ -1,7 +1,7 @@
 ---
 title: "Creating WireGuard VPN Server"
 published: 2026-11-03T11:09:05+07:00
-updated: 2026-11-25
+updated: 2026-12-16
 draft: false
 image: "../images/wireguard-vpn/featured.png"
 description: "A step-by-step WireGuard VPN server installation"
@@ -315,6 +315,56 @@ nmcli connection modify wg0 connection.autoconnect yes
 ```
 
 It's optional though. In my own case, I don't use it yet.
+
+### Modifying key pairs
+
+If you have to modify the key pairs (private & public key) and you are using this method (via `nmcli`) to connect to the Wireguard network, not only do you need to update the key pairs and config file in both your server and your client:
+
+```shell
+# the config files you need to update
+# in the server
+/etc/wireguard/server-private.key
+/etc/wireguard/server-public.key
+/etc/wireguard/wg0.conf
+
+# the config files you need to update
+# in the client
+/etc/wireguard/client-private.key
+/etc/wireguard/client-public.key
+/etc/wireguard/vpn0.conf
+```
+
+You also need to update the private and public key in `nmcli` config file located in `/etc/NetworkManager/system-connections/` in your client side (archlinux in my case):
+
+```shell title=vs0.nmconnection
+[connection]
+id=vs0
+uuid=561e4d66-9a33-4de3-a6e5-f73d4e2204ae
+type=wireguard
+autoconnect=false
+interface-name=vs0
+timestamp=1797421774
+
+[wireguard]
+private-key=<YOUR_NEW_PRIVATE_KEY>
+
+[wireguard-peer.<YOUR_NEW_PUBLIC_KEY>]
+endpoint=<VPS SERVER - REDACTED>:<PORT - REDACTED>
+persistent-keepalive=25
+allowed-ips=0.0.0.0/0;::/0;
+
+[ipv4]
+address1=192.168.69.2/32
+dns=1.1.1.1;
+dns-priority=-1500
+dns-search=~;
+method=manual
+
+[ipv6]
+addr-gen-mode=default
+dns-priority=-1500
+method=disabled
+```
 
 
 [^1]: https://www.wireguard.com/
